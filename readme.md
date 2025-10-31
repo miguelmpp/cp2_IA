@@ -135,6 +135,4 @@ O modelo com **penalização L1 e C = 0.1** se destacou, evitando overfitting e 
 O teste com RMSE comprovou que, embora o modelo continue performando bem, ele perde em calibração probabilística.  
 Dessa forma, a **log-loss é a função mais adequada** para esse tipo de problema, garantindo resultados consistentes e interpretáveis.
 
----
 
-## 📂 Estrutura final do projeto
